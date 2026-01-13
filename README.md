@@ -15,6 +15,9 @@ Traditional accuracy-based models fail because fraud cases represent less than *
 **Goal:**  
 Detect fraudulent transactions with **high recall**, even at the cost of some false positives.
 
+## Dataset
+The dataset is publicly available at:
+https://www.kaggle.com/mlg-ulb/creditcardfraud
 
 ##  System Architecture
 
